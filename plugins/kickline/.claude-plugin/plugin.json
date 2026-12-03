@@ -1,0 +1,17 @@
+{
+  "name": "kickline",
+  "version": "1.0.0",
+  "description": "Make short social posts for your brand from proven formats, and schedule them to your social accounts.",
+  "author": { "name": "Kickline", "email": "support@usekickline.com", "url": "https://usekickline.com" },
+  "homepage": "https://usekickline.com",
+  "license": "MIT",
+  "keywords": ["social media", "content", "slideshows", "tiktok", "instagram", "marketing"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Kickline API key",
+      "description": "Make one in Kickline under Workspace > API. It starts with kk_live_.",
+      "sensitive": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kickline",
+  "owner": { "name": "Kickline", "email": "support@usekickline.com" },
+  "metadata": { "description": "Kickline for Claude Code: make short social posts for your brand and schedule them." },
+  "plugins": [
+    {
+      "name": "kickline",
+      "source": "./plugins/kickline",
+      "description": "Make slideshows, videos and text posts for your brand from proven formats, and schedule them to your social accounts, from Claude Code.",
+      "category": "productivity",
+      "homepage": "https://usekickline.com"
+    }
+  ]
+}
