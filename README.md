@@ -6,16 +6,19 @@ it into Claude Code, so you can fill a week of posts from the place you already 
 
 ## What it adds
 
-- **The Kickline MCP server** (`https://usekickline.com/api/mcp`): your workspace, connected accounts, post ideas,
-  posts, making a post, scheduling and cancelling.
+- **The Kickline MCP server** (`https://usekickline.com/api/mcp`): your workspaces, connected accounts, post ideas,
+  posts, making a post, uploading your own videos and pictures, posting now, scheduling and cancelling.
 - **`/kickline:make`**: picks ideas that fit your request, makes the posts and shows them. Making a post costs credits,
   so it asks first; nothing is published until you say so.
+- **`/kickline:post`**: uploads your own video or pictures and posts them to the networks you pick, now or later. It
+  asks before anything goes out.
 - **`/kickline:check`**: what is scheduled, what failed and why, and the credits you have left.
 
 ## Setup
 
-1. Install the plugin. Claude Code asks for your **Kickline API key**: make one in Kickline under **Workspace › API**.
-2. The key is kept in your system's secure credential store and sent only to usekickline.com.
+1. Install the plugin, then run `/mcp`, pick `kickline` and sign in to Kickline in your browser.
+2. Tick the workspaces Claude may use. You can connect several; Claude asks which one when it is not clear.
+3. Remove access any time in Kickline under **Workspace › API**.
 
 ## Support
 

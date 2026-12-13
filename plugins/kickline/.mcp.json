@@ -2,8 +2,7 @@
   "mcpServers": {
     "kickline": {
       "type": "http",
-      "url": "https://usekickline.com/api/mcp",
-      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+      "url": "https://usekickline.com/api/mcp"
     }
   }
 }
