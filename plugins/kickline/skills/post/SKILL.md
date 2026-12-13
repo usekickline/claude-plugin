@@ -20,8 +20,8 @@ posts between workspaces.
    `curl -sS -X PUT --data-binary @<file> -H 'Content-Type: <type>' '<upload_url>'`. Keep each `media_url`.
    One post is one video, or up to 10 pictures.
 4. **Save.** Call `create_post` with the `media_urls` and the caption. Ask for a caption if the user gave none, and offer
-   to write one. To write it, look at the media first: open pictures; for a video, pull a few frames
-   (`ffmpeg -i <file> -vf fps=1/3 -frames:v 4 /tmp/kl-frame-%d.jpg`) and look at them. Write from what is in it. Set `ai_generated: true` only when the user says the media was made with AI.
+   to write one. To write it, look at the media first: open pictures; for a video, pull a few still frames
+   from across it and look at them. Write from what is in it. Set `ai_generated: true` only when the user says the media was made with AI.
 5. **Send.** Show the caption, the networks and when (now, or a time). Only after the user's yes, call
    `schedule_post` with `userConfirmed: true`, `platforms`, and `now: true` or `at`.
 6. **TikTok.** Before TikTok, ask who can see the post (everyone, friends, followers, only me) and ask the user to
